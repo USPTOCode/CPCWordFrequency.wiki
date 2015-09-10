@@ -6,7 +6,7 @@ The MVP will be a real-time query and text analysis for synonyms against current
 
 2. For each patent found, extract the text (at least under the DETAILED DESCRIPTION section) and place the text into an aggregate file along with all the other patents texts. That is, this can just be one big lumped, unformatted set of text.
 
-3. Do a system call out to "R" to import the aggregate text file, and run a text analysis library on it. We need to identify an "R" library that does word frequency analysis/synonyms (sometimes called stemming, but I'm not sure just regular latin/greek stemming will do what we want). Output the results into a text file/some kind of static output accessible to the Ruby script.
+3. Do a system call out to "R" to import the aggregate text file, and run a text analysis library on it. We need to identify an "R" library that does word frequency analysis/synonyms (see https://cran.r-project.org/web/views/NaturalLanguageProcessing.html for some options). Output the results into a text file/some kind of static output accessible to the Ruby script.
 
 4. Import the analysis into the Ruby script, and format it for being served up through a web server (we can use Sinatra as we did for the quiz app).
 
